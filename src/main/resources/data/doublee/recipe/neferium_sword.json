@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "doublee:neferium_upgrade_smithing_template",
+  "base": "minecraft:netherite_sword",
+  "addition": "doublee:neferium_ingot",
+  "result": {
+    "id": "minecraft:netherite_sword",
+    "components": {
+      "minecraft:item_name": "Neferium Sword",
+      "minecraft:item_model": "doublee:neferium_sword",
+      "minecraft:custom_data": {
+        "neferium": 1
+      },
+      "minecraft:rarity": "epic"
+    }
+  }
+}

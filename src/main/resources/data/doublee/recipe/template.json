@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NNN",
+    "DTD",
+    "DDD"
+  ],
+  "key": {
+    "N": "doublee:neferium_ingot",
+    "D": "minecraft:diamond",
+    "T": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "result": {
+    "id": "doublee:neferium_upgrade_smithing_template"
+  }
+}

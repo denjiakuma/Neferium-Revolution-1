@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DGD",
+    " D "
+  ],
+  "key": {
+    "D": "minecraft:diamond_block",
+    "G": "minecraft:grindstone"
+  },
+  "result": {
+    "id": "doublee:double_e"
+  }
+}

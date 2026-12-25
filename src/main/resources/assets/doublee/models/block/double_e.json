@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/grindstone",
+  "textures": {
+    "particle": "doublee:block/ee_particle",
+    "round": "doublee:block/ee_round",
+    "side": "doublee:block/ee_side",
+    "pivot": "doublee:block/ee_pivot",
+    "leg": "doublee:block/ee_leg"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "doublee:nefarium_ore",
+  "result": {
+    "id": "doublee:neferium_ingot"
+  },
+  "experience": 2,
+  "cookingtime": 200
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "doublee:neferium_upgrade_smithing_template",
+  "base": "minecraft:netherite_boots",
+  "addition": "doublee:neferium_ingot",
+  "result": {
+    "id": "minecraft:netherite_boots",
+    "components": {
+      "minecraft:item_name": "Neferium Boots",
+      "minecraft:item_model": "doublee:neferium_boots",
+      "minecraft:custom_data": {
+        "neferium": 1
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:equippable": {
+        "slot": "feet",
+        "asset_id": "doublee:neferium",
+        "equip_sound": "minecraft:item.armor.equip_netherite"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "doublee:neferium_upgrade_smithing_template",
+  "base": "minecraft:netherite_pickaxe",
+  "addition": "doublee:neferium_ingot",
+  "result": {
+    "id": "minecraft:netherite_pickaxe",
+    "components": {
+      "minecraft:item_name": "Neferium Pickaxe",
+      "minecraft:item_model": "doublee:neferium_pickaxe",
+      "minecraft:custom_data": {
+        "neferium": 1
+      },
+      "minecraft:rarity": "epic"
+    }
+  }
+}

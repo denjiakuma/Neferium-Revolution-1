@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "doublee:neferium_upgrade_smithing_template",
+  "base": "minecraft:netherite_shovel",
+  "addition": "doublee:neferium_ingot",
+  "result": {
+    "id": "minecraft:netherite_shovel",
+    "components": {
+      "minecraft:item_name": "Neferium Shovel",
+      "minecraft:item_model": "doublee:neferium_shovel",
+      "minecraft:custom_data": {
+        "neferium": 1
+      },
+      "minecraft:rarity": "epic"
+    }
+  }
+}
