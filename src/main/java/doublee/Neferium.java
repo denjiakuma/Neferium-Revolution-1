@@ -16,6 +16,18 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.item.AxeItem;
+import net.minecraft.world.item.HoeItem;
+import net.minecraft.world.item.ShovelItem;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.ToolMaterial;
+import net.minecraft.world.item.equipment.ArmorMaterials;
+import net.minecraft.world.item.equipment.ArmorType;
+import net.minecraft.world.item.equipment.Equippable;
+import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -41,6 +53,20 @@ public class Neferium {
         return item;
     }
 
+    static void gear(String name, java.util.function.Function<Item.Properties, Item> make) {
+        CompoundTag tag = new CompoundTag();
+        tag.putInt("neferium", 1);
+        item(name, p -> make.apply(p.fireResistant().rarity(Rarity.EPIC)
+            .component(DataComponents.CUSTOM_DATA, CustomData.of(tag))));
+    }
+
+    static void armor(String name, ArmorType type, EquipmentSlot slot) {
+        gear(name, p -> new Item(p.humanoidArmor(ArmorMaterials.NETHERITE, type)
+            .component(DataComponents.EQUIPPABLE, Equippable.builder(slot)
+                .setAsset(ResourceKey.create(EquipmentAssets.ROOT_ID, id("neferium")))
+                .setEquipSound(SoundEvents.ARMOR_EQUIP_NETHERITE).build())));
+    }
+
     public static void register() {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, id("nefarium_ore"));
         Block ore = Registry.register(BuiltInRegistries.BLOCK, key,
@@ -48,6 +74,17 @@ public class Neferium {
         item("nefarium_ore", p -> new BlockItem(ore, p.useBlockDescriptionPrefix()));
         INGOT = item("neferium_ingot", p -> new Item(p.fireResistant()));
         item("neferium_upgrade_smithing_template", p -> new Item(p));
+
+        ToolMaterial metal = ToolMaterial.NETHERITE;
+        gear("neferium_sword", p -> new Item(p.sword(metal, 3.0f, -2.4f)));
+        gear("neferium_pickaxe", p -> new Item(p.pickaxe(metal, 1.0f, -2.8f)));
+        gear("neferium_axe", p -> new AxeItem(metal, 5.0f, -3.0f, p));
+        gear("neferium_shovel", p -> new ShovelItem(metal, 1.5f, -3.0f, p));
+        gear("neferium_hoe", p -> new HoeItem(metal, -4.0f, 0.0f, p));
+        armor("neferium_helmet", ArmorType.HELMET, EquipmentSlot.HEAD);
+        armor("neferium_chestplate", ArmorType.CHESTPLATE, EquipmentSlot.CHEST);
+        armor("neferium_leggings", ArmorType.LEGGINGS, EquipmentSlot.LEGS);
+        armor("neferium_boots", ArmorType.BOOTS, EquipmentSlot.FEET);
 
         BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES,
             ResourceKey.create(Registries.PLACED_FEATURE, id("nefarium_ore")));

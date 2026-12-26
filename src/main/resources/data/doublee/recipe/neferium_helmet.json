@@ -4,19 +4,6 @@
   "base": "minecraft:netherite_helmet",
   "addition": "doublee:neferium_ingot",
   "result": {
-    "id": "minecraft:netherite_helmet",
-    "components": {
-      "minecraft:item_name": "Neferium Helmet",
-      "minecraft:item_model": "doublee:neferium_helmet",
-      "minecraft:custom_data": {
-        "neferium": 1
-      },
-      "minecraft:rarity": "epic",
-      "minecraft:equippable": {
-        "slot": "head",
-        "asset_id": "doublee:neferium",
-        "equip_sound": "minecraft:item.armor.equip_netherite"
-      }
-    }
+    "id": "doublee:neferium_helmet"
   }
 }

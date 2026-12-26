@@ -4,14 +4,6 @@
   "base": "minecraft:netherite_axe",
   "addition": "doublee:neferium_ingot",
   "result": {
-    "id": "minecraft:netherite_axe",
-    "components": {
-      "minecraft:item_name": "Neferium Axe",
-      "minecraft:item_model": "doublee:neferium_axe",
-      "minecraft:custom_data": {
-        "neferium": 1
-      },
-      "minecraft:rarity": "epic"
-    }
+    "id": "doublee:neferium_axe"
   }
 }

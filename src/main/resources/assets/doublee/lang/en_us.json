@@ -147,5 +147,14 @@
   "enchantment.level.152": "CLII",
   "enchantment.level.153": "CLIII",
   "enchantment.level.154": "CLIV",
-  "enchantment.level.155": "CLV"
+  "enchantment.level.155": "CLV",
+  "item.doublee.neferium_sword": "Neferium Sword",
+  "item.doublee.neferium_pickaxe": "Neferium Pickaxe",
+  "item.doublee.neferium_axe": "Neferium Axe",
+  "item.doublee.neferium_shovel": "Neferium Shovel",
+  "item.doublee.neferium_hoe": "Neferium Hoe",
+  "item.doublee.neferium_helmet": "Neferium Helmet",
+  "item.doublee.neferium_chestplate": "Neferium Chestplate",
+  "item.doublee.neferium_leggings": "Neferium Leggings",
+  "item.doublee.neferium_boots": "Neferium Boots"
 }

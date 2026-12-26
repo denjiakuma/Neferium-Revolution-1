@@ -4,19 +4,6 @@
   "base": "minecraft:netherite_leggings",
   "addition": "doublee:neferium_ingot",
   "result": {
-    "id": "minecraft:netherite_leggings",
-    "components": {
-      "minecraft:item_name": "Neferium Leggings",
-      "minecraft:item_model": "doublee:neferium_leggings",
-      "minecraft:custom_data": {
-        "neferium": 1
-      },
-      "minecraft:rarity": "epic",
-      "minecraft:equippable": {
-        "slot": "legs",
-        "asset_id": "doublee:neferium",
-        "equip_sound": "minecraft:item.armor.equip_netherite"
-      }
-    }
+    "id": "doublee:neferium_leggings"
   }
 }
