@@ -1,0 +1,17 @@
+Neferium Revolution License v1.0
+
+Copyright © 2026 NulNeyr
+
+Permission is granted to use Neferium Revolution in modpacks, videos, livestreams and other content, including monetized content, provided that proper credit is given.
+
+Conditions
+
+- Credit the original creator.
+- Link to the official CurseForge project page.
+- Tag the creator's profile whenever possible.
+- Do not claim the mod or its original assets as your own.
+- Do not independently reupload or redistribute the mod without permission, except as part of a modpack.
+
+All other rights are reserved by the copyright holder.
+
+This license applies only to original material owned by the creator.
